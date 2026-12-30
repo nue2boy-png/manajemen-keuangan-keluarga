@@ -1,0 +1,19 @@
+{
+  "name": "Keuangan Keluarga",
+  "short_name": "Keuangan",
+  "description": "Pelacak keuangan keluarga pribadi yang tenang, cepat, dan aman.",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F0FDF4",
+  "theme_color": "#16A34A",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
